@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://rituuusinghhh.github.io/typeracer/sitemap.xml
